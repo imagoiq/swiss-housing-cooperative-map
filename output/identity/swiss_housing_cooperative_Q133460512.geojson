@@ -656,6 +656,12 @@
             "addr:postcode": "1860",
             "addr:street": "Avenue du Chamossaire",
             "addr:housenumber": "3"
+          },
+          {
+            "addr:city": "Aigle",
+            "addr:postcode": "1860",
+            "addr:street": "Rue du Midi",
+            "addr:housenumber": "19"
           }
         ],
         "id": "way/1381474500",
