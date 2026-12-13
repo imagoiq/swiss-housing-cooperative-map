@@ -1766,7 +1766,6 @@
       "id": "way/305610570",
       "properties": {
         "addr:city": "Bevaix",
-        "addr:housenumber": "13c",
         "addr:postcode": "2022",
         "addr:street": "Chemin des Jonchères",
         "building": "apartments",
@@ -1786,6 +1785,14 @@
         "roof:levels": "0",
         "roof:shape": "flat",
         "start_date": "1994",
+        "addr": [
+          {
+            "addr:city": "Bevaix",
+            "addr:postcode": "2022",
+            "addr:street": "Chemin des Jonchères",
+            "addr:housenumber": "13c"
+          }
+        ],
         "id": "way/305610570",
         "start_date_parsed": "1994-01-01T00:00:00.000Z",
         "operator:start_date": "1920-01-01T00:00:00Z",
@@ -1796,24 +1803,24 @@
         "coordinates": [
           [
             [
-              6.8105026,
-              46.9257526
+              6.8104836,
+              46.9257452
             ],
             [
-              6.8105847,
-              46.9257241
+              6.8105597,
+              46.9257182
             ],
             [
-              6.8107843,
-              46.9259927
+              6.8107677,
+              46.9259918
             ],
             [
-              6.8107023,
-              46.9260211
+              6.8106915,
+              46.9260188
             ],
             [
-              6.8105026,
-              46.9257526
+              6.8104836,
+              46.9257452
             ]
           ]
         ]
@@ -1824,7 +1831,6 @@
       "id": "way/305610628",
       "properties": {
         "addr:city": "Bevaix",
-        "addr:housenumber": "13",
         "addr:postcode": "2022",
         "addr:street": "Chemin des Jonchères",
         "building": "apartments",
@@ -1844,6 +1850,14 @@
         "roof:levels": "0",
         "roof:shape": "flat",
         "start_date": "1994",
+        "addr": [
+          {
+            "addr:city": "Bevaix",
+            "addr:postcode": "2022",
+            "addr:street": "Chemin des Jonchères",
+            "addr:housenumber": "13"
+          }
+        ],
         "id": "way/305610628",
         "start_date_parsed": "1994-01-01T00:00:00.000Z",
         "operator:start_date": "1920-01-01T00:00:00Z",
@@ -1854,24 +1868,24 @@
         "coordinates": [
           [
             [
-              6.8100718,
-              46.9259058
+              6.8100583,
+              46.925895
             ],
             [
-              6.8101538,
-              46.9258773
+              6.8101317,
+              46.9258693
             ],
             [
-              6.8103535,
-              46.9261459
+              6.8103386,
+              46.9261447
             ],
             [
-              6.8102714,
-              46.9261743
+              6.8102652,
+              46.9261704
             ],
             [
-              6.8100718,
-              46.9259058
+              6.8100583,
+              46.925895
             ]
           ]
         ]
@@ -1882,7 +1896,6 @@
       "id": "way/305610631",
       "properties": {
         "addr:city": "Bevaix",
-        "addr:housenumber": "13b",
         "addr:postcode": "2022",
         "addr:street": "Chemin des Jonchères",
         "building": "apartments",
@@ -1902,6 +1915,14 @@
         "roof:levels": "0",
         "roof:shape": "flat",
         "start_date": "1994",
+        "addr": [
+          {
+            "addr:city": "Bevaix",
+            "addr:postcode": "2022",
+            "addr:street": "Chemin des Jonchères",
+            "addr:housenumber": "13b"
+          }
+        ],
         "id": "way/305610631",
         "start_date_parsed": "1994-01-01T00:00:00.000Z",
         "operator:start_date": "1920-01-01T00:00:00Z",
@@ -1912,28 +1933,24 @@
         "coordinates": [
           [
             [
-              6.8102835,
-              46.9258315
+              6.8102674,
+              46.9258244
             ],
             [
-              6.8103655,
-              46.925803
+              6.8103485,
+              46.9257953
             ],
             [
-              6.8105652,
-              46.9260716
+              6.8105558,
+              46.9260651
             ],
             [
-              6.8104832,
-              46.9261
+              6.8104747,
+              46.9260942
             ],
             [
-              6.8104178,
-              46.9260121
-            ],
-            [
-              6.8102835,
-              46.9258315
+              6.8102674,
+              46.9258244
             ]
           ]
         ]

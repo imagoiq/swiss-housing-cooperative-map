@@ -1,5 +1,26 @@
 [
   {
+    "id": "way/305610570",
+    "errors": [
+      "Address duplication",
+      "Partial address"
+    ]
+  },
+  {
+    "id": "way/305610628",
+    "errors": [
+      "Address duplication",
+      "Partial address"
+    ]
+  },
+  {
+    "id": "way/305610631",
+    "errors": [
+      "Address duplication",
+      "Partial address"
+    ]
+  },
+  {
     "id": "way/448844030",
     "errors": [
       "Missing owner:wikidata"
